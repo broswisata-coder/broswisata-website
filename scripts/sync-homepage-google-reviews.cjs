@@ -5,13 +5,21 @@ const root = path.resolve(__dirname, "..");
 const checkOnly = process.argv.includes("--check");
 const profileUrl = "https://share.google/Uv9LJLkbDjYHhMzTj";
 const reviewUrl = "https://g.page/r/CX9qI0qT4zLYEAE/review";
-// Verified against the public Google Maps profile on 6 November 2026.
+// Verified against the public Google Maps profile on 30 November 2026.
 // This is a dated snapshot, not a live Google rating widget.
-const googleRating = { value: 4.7, count: 11 };
+const googleRating = { value: 4.8, count: 12 };
 const reviewsPageUrl =
   "https://www.google.com/maps/place/Bros+Wisata/@3.5861596,98.6271794,17z/data=!4m8!3m7!1s0x30312fecda7f828b:0xd832e3934a236a7f!8m2!3d3.5861596!4d98.6271794!9m1!1b1!16s%2Fg%2F11m5qcc1q1";
 
 const reviews = [
+  {
+    initials: "MH",
+    name: "Matheus Hammes",
+    quote:
+      "Ahmad was great, he gave me the best experience I could have asked for.",
+    excerpt: true,
+    url: reviewsPageUrl,
+  },
   {
     initials: "YH",
     name: "Yolanda H",
@@ -49,6 +57,7 @@ const reviews = [
     initials: "BT",
     name: "Bob Tian",
     quote: "very good service and reasonableb price",
+    featured: false,
   },
   {
     initials: "QL",
@@ -71,15 +80,15 @@ const locales = {
     intro:
       "Pengalaman yang dibagikan langsung melalui profil Google Business BROS Wisata.",
     basedOn: `Berdasarkan ${googleRating.count} ulasan Google`,
-    updated: "Rating diverifikasi 6 November 2026",
+    updated: "Rating diverifikasi 30 November 2026",
     original: "Kutipan pilihan ditampilkan dalam bahasa asli reviewer. Semua ulasan tersedia di Google.",
     excerpt: "Kutipan ulasan",
     aboutRating: "Rating Google",
-    ratingValue: "4,7",
+    ratingValue: "4,8",
     source: "Lihat di Google",
     allReviews: "Lihat semua ulasan",
     writeReview: "Tulis ulasan Google",
-    ratingLabel: `Rating Google 4,7 dari 5 berdasarkan ${googleRating.count} ulasan`,
+    ratingLabel: `Rating Google 4,8 dari 5 berdasarkan ${googleRating.count} ulasan`,
   },
   en: {
     files: ["en/index.html", "en/bros-wisata-homepage.html"],
@@ -88,15 +97,15 @@ const locales = {
     intro:
       "Experiences shared directly through the BROS Wisata Google Business profile.",
     basedOn: `Based on ${googleRating.count} Google reviews`,
-    updated: "Rating verified 6 November 2026",
+    updated: "Rating verified 30 November 2026",
     original: "Selected excerpts are shown in each reviewer's original language. All reviews are available on Google.",
     excerpt: "Review excerpt",
     aboutRating: "Google rating",
-    ratingValue: "4.7",
+    ratingValue: "4.8",
     source: "View on Google",
     allReviews: "See all reviews",
     writeReview: "Write a Google review",
-    ratingLabel: `Google rating 4.7 out of 5 based on ${googleRating.count} reviews`,
+    ratingLabel: `Google rating 4.8 out of 5 based on ${googleRating.count} reviews`,
   },
   ms: {
     files: ["ms/index.html", "ms/bros-wisata-homepage.html"],
@@ -105,15 +114,15 @@ const locales = {
     intro:
       "Pengalaman yang dikongsi terus melalui profil Google Business BROS Wisata.",
     basedOn: `Berdasarkan ${googleRating.count} ulasan Google`,
-    updated: "Rating disahkan 6 November 2026",
+    updated: "Rating disahkan 30 November 2026",
     original: "Petikan terpilih dipaparkan dalam bahasa asal pengulas. Semua ulasan tersedia di Google.",
     excerpt: "Petikan ulasan",
     aboutRating: "Penilaian Google",
-    ratingValue: "4.7",
+    ratingValue: "4.8",
     source: "Lihat di Google",
     allReviews: "Lihat semua ulasan",
     writeReview: "Tulis ulasan Google",
-    ratingLabel: `Rating Google 4.7 daripada 5 berdasarkan ${googleRating.count} ulasan`,
+    ratingLabel: `Rating Google 4.8 daripada 5 berdasarkan ${googleRating.count} ulasan`,
   },
 };
 
