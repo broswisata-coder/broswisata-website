@@ -396,8 +396,13 @@ const products = {
   },
   D2: {
     icon: 'multiple', group: 'multiple', sources: [classification, officialList],
+    modifiedDate: '2026-12-08',
     copy: {
       id: {
+        title: 'Visa D2 Indonesia: Bisnis Multiple Entry | BROS Wisata',
+        heading: 'Visa D2 Indonesia',
+        description: 'Visa D2 Indonesia untuk kunjungan bisnis berulang. Baca tujuan, persiapan dokumen, serta perbedaan masa berlaku dan masa tinggal bersama Ms Yana.',
+        purposeHeading: 'Visa D2 Indonesia untuk apa?',
         summary: 'Pilihan kunjungan bisnis beberapa kali bagi pemohon yang membutuhkan perjalanan berulang ke Indonesia dengan agenda dan hubungan bisnis yang jelas.',
         purpose: 'Untuk pembicaraan bisnis, rapat, negosiasi atau kegiatan kunjungan yang sesuai izin. Jelaskan frekuensi perjalanan, perusahaan penerima dan kegiatan di setiap kunjungan, bukan hanya meminta masa berlaku terpanjang.',
         stay: 'Multiple entry memungkinkan beberapa kedatangan dalam ketentuan visa yang diberikan. Masa berlaku visa berbeda dari batas tinggal pada setiap kedatangan; keduanya perlu dikonfirmasi Ms Yana.',
@@ -414,6 +419,10 @@ const products = {
         ],
       },
       en: {
+        title: 'Indonesia D2 Business Visa: Multiple Entry | BROS Wisata',
+        heading: 'Indonesia D2 Visa',
+        description: 'Indonesia D2 business visa for repeat visits. Review the purpose, document preparation, visa validity and permitted stay with Ms Yana.',
+        purposeHeading: 'What is Indonesia Visa D2 for?',
         summary: 'A multiple-entry business-visit option for applicants needing repeat trips to Indonesia with a defined agenda and business relationship.',
         purpose: 'For business discussions, meetings, negotiations or visit activities consistent with the permission granted. Explain travel frequency, receiving companies and activities on each visit, rather than only requesting the longest validity.',
         stay: 'Multiple entry allows repeat arrivals under the visa conditions granted. Visa validity differs from the stay limit on each arrival; Ms Yana must confirm both separately.',
@@ -430,6 +439,10 @@ const products = {
         ],
       },
       ms: {
+        title: 'Visa D2 Indonesia: Perniagaan Berbilang Kemasukan | BROS Wisata',
+        heading: 'Visa D2 Indonesia',
+        description: 'Visa D2 Indonesia untuk lawatan perniagaan berulang. Semak tujuan, persediaan dokumen, tempoh sah visa dan tempoh tinggal bersama Ms Yana.',
+        purposeHeading: 'Visa D2 Indonesia untuk tujuan apa?',
         summary: 'Pilihan lawatan perniagaan berbilang kemasukan untuk pemohon yang memerlukan perjalanan berulang ke Indonesia dengan agenda dan hubungan perniagaan yang jelas.',
         purpose: 'Untuk perbincangan perniagaan, mesyuarat, rundingan atau aktiviti lawatan yang sepadan dengan permit. Nyatakan kekerapan perjalanan, syarikat penerima dan aktiviti setiap lawatan, bukan sekadar meminta tempoh sah paling lama.',
         stay: 'Berbilang kemasukan membolehkan ketibaan berulang mengikut syarat visa yang diberikan. Tempoh sah visa berbeza daripada had tinggal setiap ketibaan; Ms Yana perlu mengesahkan kedua-duanya secara berasingan.',
@@ -502,11 +515,14 @@ const products = {
   },
   D17: {
     icon: 'review', group: 'multiple', sources: [classification, officialList],
-    modifiedDate: '2026-11-12',
+    relatedCodes: ['C17', 'D2', 'D12'],
+    modifiedDate: '2026-12-08',
     copy: {
       id: {
+        title: 'Visa D17 Indonesia: Audit & Inspeksi | BROS Wisata',
+        heading: 'Visa D17 Indonesia',
         summary: 'Pilihan kunjungan beberapa kali untuk agenda audit, kendali mutu atau inspeksi yang berulang dan sesuai ruang lingkup izin yang diberikan.',
-        description: 'Visa D17 Indonesia untuk audit, kendali mutu produksi atau inspeksi pada cabang perusahaan. Baca tujuan, dokumen dan batasan bersama Ms Yana.',
+        description: 'Visa D17 Indonesia untuk audit, kendali mutu produksi atau inspeksi berulang di cabang perusahaan. Baca tujuan, dokumen dan batasannya bersama Ms Yana.',
         purposeHeading: 'Visa D17 untuk apa?',
         purposeAnswer: 'Visa D17 adalah visa kunjungan beberapa kali perjalanan untuk audit, kendali mutu produksi atau inspeksi pada cabang perusahaan di Indonesia. Kesesuaian kegiatan dan kelayakan pemohon tetap ditinjau Ms Yana; ini bukan izin bekerja umum.',
         purpose: 'Jelaskan perusahaan yang diperiksa, hubungan antarperusahaan, lokasi, jadwal dan tugas pada setiap kunjungan. Kebutuhan beberapa perjalanan perlu dinilai bersama kegiatan sebenarnya, bukan hanya berdasarkan frekuensi penerbangan.',
@@ -524,8 +540,10 @@ const products = {
         ],
       },
       en: {
+        title: 'Indonesia D17 Visa: Audit & Inspection | BROS Wisata',
+        heading: 'Indonesia D17 Visa',
         summary: 'A multiple-entry option for repeat audit, quality-control or inspection visits within the scope of the permission granted.',
-        description: 'Indonesia Visa D17 for audit, production quality control or inspection at company branches. Read the purpose, document preparation and limits with Ms Yana.',
+        description: 'Indonesia D17 visa for repeat audit, production quality control or company-branch inspections. Read the purpose, documents and limits with Ms Yana.',
         purposeHeading: 'What is Indonesia Visa D17 for?',
         purposeAnswer: 'Visa D17 is Indonesia’s multiple-entry visit category for audit, production quality control or inspection at company branches in Indonesia. Ms Yana still reviews the actual activities and applicant eligibility; this is not general work permission.',
         purpose: 'Explain the companies being inspected, company relationships, locations, schedule and tasks on each visit. The need for repeat travel is reviewed alongside the actual activities, not flight frequency alone.',
@@ -543,8 +561,10 @@ const products = {
         ],
       },
       ms: {
+        title: 'Visa D17 Indonesia: Audit & Pemeriksaan | BROS Wisata',
+        heading: 'Visa D17 Indonesia',
         summary: 'Pilihan berbilang kemasukan bagi lawatan audit, kawalan mutu atau pemeriksaan berulang dalam skop permit yang diberikan.',
-        description: 'Visa D17 Indonesia untuk audit, kawalan mutu pengeluaran atau pemeriksaan di cawangan syarikat. Semak tujuan, dokumen dan batasan bersama Ms Yana.',
+        description: 'Visa D17 Indonesia untuk audit, kawalan mutu pengeluaran atau pemeriksaan berulang di cawangan syarikat. Semak dokumen dan batasan bersama Ms Yana.',
         purposeHeading: 'Visa D17 untuk tujuan apa?',
         purposeAnswer: 'Visa D17 ialah kategori visa lawatan berbilang kemasukan untuk audit, kawalan mutu pengeluaran atau pemeriksaan di cawangan syarikat di Indonesia. Ms Yana tetap menyemak aktiviti sebenar dan kelayakan pemohon; ini bukan kebenaran bekerja secara umum.',
         purpose: 'Nyatakan syarikat yang diperiksa, hubungan antara syarikat, lokasi, jadual serta tugas setiap lawatan. Keperluan perjalanan berulang dinilai bersama aktiviti sebenar, bukan berdasarkan kekerapan penerbangan sahaja.',

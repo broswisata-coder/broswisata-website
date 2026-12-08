@@ -6,3 +6,21 @@
 
 /assets/bros-ops.js
   X-Robots-Tag: noindex, nofollow, noarchive
+
+/scripts/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/src/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/assets/pdf/internal/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/tmp/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/output/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/outputs/*
+  X-Robots-Tag: noindex, nofollow, noarchive
